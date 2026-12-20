@@ -6,3 +6,7 @@ Return JSON: {"prediction":7} (example; integer 0–9).
 The image is 280 x 280, white strokes on black background.
 You implement decoding, preprocessing to MNIST format, model loading and inference.
 No backend or mock predictions are included.
+
+
+TRY IT HERE:
+https://digit-recogniser-yrxu.onrender.com/
