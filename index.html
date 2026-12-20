@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>DigitLab</title>
+
+    <link rel="stylesheet" href="../static/style.css">
+    <script src="../static/script.js" defer></script>
+</head>
+
+<body>
+    <main>
+
+        <header>
+            <div class="brand">
+                <span class="logo">D.</span>
+                DigitLab
+            </div>
+
+            <span class="tag">NEURAL NETWORK / 01</span>
+        </header>
+
+        <section class="intro">
+
+            <p class="eyebrow">THE HANDWRITING EXPERIMENT</p>
+
+            <h1>
+                Draw a digit.<br>
+                <em>Let the machine think.</em>
+            </h1>
+
+            <p>
+                Draw any number from 0 to 9 and see what
+                your neural network recognizes.
+            </p>
+
+        </section>
+
+        <section class="workspace">
+
+            <article>
+
+                <div class="heading">
+                    <span>01 / INPUT</span>
+                    <h2>Draw your digit</h2>
+                </div>
+
+                <canvas
+                    id="drawing"
+                    width="280"
+                    height="280"
+                    aria-label="Draw a digit here">
+                </canvas>
+
+                <div class="actions">
+
+                    <button id="clear">
+                        Clear canvas
+                    </button>
+
+                    <button id="predict">
+                        Predict <span>↗</span>
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article>
+
+                <div class="heading">
+                    <span>02 / OUTPUT</span>
+                    <h2>Recognized digit</h2>
+                </div>
+
+                <div class="result" aria-live="polite">
+
+                    <span id="digit">—</span>
+
+                    <p id="status">
+                        Waiting for your drawing
+                    </p>
+
+                </div>
+
+                <p class="hint">One digit. One prediction.</p>
+
+            </article>
+
+        </section>
+
+        <footer>
+            BUILT FROM SCRATCH
+            <span>NumPy · Python · Neural Networks</span>
+        </footer>
+
+    </main>
+</body>
+
+</html>
